@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Sign In — Aurora Sidus Study Portal</title>
+  <link rel="icon" href="/assets/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/portal.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;">
+        <div class="auth-brand" style="margin-bottom:0;">
+          <img src="/assets/aurora-logo.png" alt="Aurora University" />
+          <div>
+            <div class="brand-title">Aurora Sidus Portal</div>
+            <div class="brand-subtitle">Student Learning &amp; Study Hub</div>
+          </div>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle-btn" title="Toggle Dark/Light Mode">◐</button>
+      </div>
+
+      <h1 style="font-size:1.35rem;font-weight:700;margin:8px 0 4px;">Welcome back, Student</h1>
+      <p style="font-size:0.86rem;color:var(--text-subtle);margin:0 0 20px;">
+        Sign in with your university email or registration number to access notes, PYQs, timetable, and assignments.
+      </p>
+
+      <div id="auth-error" class="alert alert-danger hidden"></div>
+
+      <form id="student-login-form">
+        <div class="form-group">
+          <label class="form-label" for="identifier">Email or Registration Number</label>
+          <input class="form-control" id="identifier" name="identifier" type="text" placeholder="e.g. student@aurora.edu.in or 252U1R4003" required autocomplete="username" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="password">Password</label>
+          <input class="form-control" id="password" name="password" type="password" placeholder="Enter your password" required autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;margin-top:6px;" id="login-submit-btn">
+          Sign In to Student Portal
+        </button>
+      </form>
+
+      <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;font-size:0.84rem;gap:10px;flex-wrap:wrap;">
+        <span style="color:var(--text-subtle);">New student? <a href="/register" style="font-weight:600;">Create account</a></span>
+        <a href="/legacy-snapshot/dashboard.html" style="color:var(--text-subtle);font-size:0.78rem;">View Legacy Snapshot</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

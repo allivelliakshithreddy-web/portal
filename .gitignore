@@ -1,0 +1,14 @@
+node_modules/
+.env
+data/
+uploads/
+!uploads/.gitkeep
+*.log
+
+# Exclude personal ERP snapshot data & photo from public repository
+server.sidus.net/
+au-erp-production-storage.s3.ap-south-1.amazonaws.com/
+public/assets/student-photo.jpg
+_DataURI/
+www.sidus.net/
+

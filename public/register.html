@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration — Aurora Sidus Study Portal</title>
+  <link rel="icon" href="/assets/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/portal.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card wide">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;">
+        <div class="auth-brand" style="margin-bottom:0;">
+          <img src="/assets/aurora-logo.png" alt="Aurora University" />
+          <div>
+            <div class="brand-title">Aurora Sidus Portal</div>
+            <div class="brand-subtitle">Student Account Registration</div>
+          </div>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle-btn" title="Toggle Dark/Light Mode">◐</button>
+      </div>
+
+      <h1 style="font-size:1.35rem;font-weight:700;margin:8px 0 4px;">Create your Student Account</h1>
+      <p style="font-size:0.86rem;color:var(--text-subtle);margin:0 0 18px;">
+        Register once to track your semester study progress, download notes &amp; PYQs, and submit practice quizzes.
+      </p>
+
+      <div id="auth-error" class="alert alert-danger hidden"></div>
+
+      <form id="student-register-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="fullName">Full Name *</label>
+            <input class="form-control" id="fullName" name="fullName" type="text" placeholder="e.g. Allivelli Akshith Reddy" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="registrationNo">Registration No</label>
+            <input class="form-control" id="registrationNo" name="registrationNo" type="text" placeholder="e.g. 252U1R4003" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address *</label>
+            <input class="form-control" id="email" name="email" type="email" placeholder="student@aurora.edu.in" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="phone">Mobile Number</label>
+            <input class="form-control" id="phone" name="phone" type="tel" placeholder="10-digit mobile" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="department">Department</label>
+            <input class="form-control" id="department" name="department" type="text" value="Computer Science Engineering" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="semester">Current Semester</label>
+            <select class="form-control" id="semester" name="semester">
+              <option value="1">Semester 1</option>
+              <option value="2">Semester 2</option>
+              <option value="3">Semester 3</option>
+              <option value="4" selected>Semester 4</option>
+              <option value="5">Semester 5</option>
+              <option value="6">Semester 6</option>
+              <option value="7">Semester 7</option>
+              <option value="8">Semester 8</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="password">Password (min 8 chars) *</label>
+            <input class="form-control" id="password" name="password" type="password" minlength="8" placeholder="At least 8 characters" required autocomplete="new-password" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="confirmPassword">Confirm Password *</label>
+            <input class="form-control" id="confirmPassword" name="confirmPassword" type="password" minlength="8" placeholder="Re-enter password" required autocomplete="new-password" />
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;margin-top:6px;" id="register-submit-btn">
+          Register &amp; Open Study Portal
+        </button>
+      </form>
+
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border);text-align:center;font-size:0.84rem;color:var(--text-subtle);">
+        Already registered? <a href="/login" style="font-weight:600;">Sign in here</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
