@@ -65,7 +65,7 @@ function updateTopbarUser() {
   if (!state.user) return;
   document.getElementById('topbar-name').textContent = state.user.fullName;
   document.getElementById('topbar-reg').textContent = `${state.user.registrationNo || 'Student'} • Sem ${state.user.semester}`;
-  document.getElementById('topbar-avatar').src = state.user.avatarUrl || '/assets/student-photo.jpg';
+  document.getElementById('topbar-avatar').src = state.user.avatarUrl || '/assets/default-avatar.svg';
 }
 
 async function logoutStudent() {
@@ -1067,7 +1067,7 @@ function renderProfile(main) {
     <div class="grid-2">
       <div class="card">
         <div style="display:flex;align-items:center;gap:16px;margin-bottom:18px;">
-          <img src="${esc(u.avatarUrl || '/assets/student-photo.jpg')}" alt="Student" style="width:68px;height:68px;border-radius:50%;object-fit:cover;border:2px solid var(--border);" />
+          <img src="${esc(u.avatarUrl || '/assets/default-avatar.svg')}" alt="Student" style="width:68px;height:68px;border-radius:50%;object-fit:cover;border:2px solid var(--border);" />
           <div>
             <h2 style="margin:0;font-size:1.15rem;">${esc(u.fullName)}</h2>
             <div style="font-size:0.84rem;color:var(--text-subtle);">${esc(u.email)}</div>

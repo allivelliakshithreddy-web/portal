@@ -11,7 +11,7 @@
     "test": "node tests/verify-portal.js"
   },
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=22.14.0"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",

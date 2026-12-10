@@ -26,7 +26,7 @@ function sanitizeUser(row) {
     semester: row.semester,
     section: row.section,
     phone: row.phone,
-    avatarUrl: row.avatar_url || '/assets/student-photo.jpg',
+    avatarUrl: row.avatar_url || '/assets/default-avatar.svg',
     bio: row.bio || '',
     isActive: row.is_active === 1,
     lastLoginAt: row.last_login_at,
@@ -92,7 +92,7 @@ router.post('/register', async (req, res) => {
       INSERT INTO users (
         id, registration_no, email, password_hash, full_name, role,
         program, department, semester, section, phone, avatar_url, is_active, last_login_at, created_at, updated_at
-      ) VALUES (?, ?, ?, ?, ?, 'student', ?, ?, ?, ?, ?, '/assets/student-photo.jpg', 1, ?, ?, ?)
+      ) VALUES (?, ?, ?, ?, ?, 'student', ?, ?, ?, ?, ?, '/assets/default-avatar.svg', 1, ?, ?, ?)
     `).run(id, registrationNo, email, passwordHash, fullName, program, department, semester, section, phone, now, now, now);
 
     const created = db.prepare('SELECT * FROM users WHERE id = ?').get(id);

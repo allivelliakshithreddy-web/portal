@@ -14,6 +14,7 @@ const adminRoutes = require('./src/routes/admin');
 
 function createApp() {
   const app = express();
+  app.set('trust proxy', 1);
 
   app.use(
     helmet({
